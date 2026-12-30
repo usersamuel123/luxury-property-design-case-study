@@ -1,71 +1,67 @@
-# Luxury property design
-**03 / Art direction · editorial web prototype**
+# Luxury property design — Paradisi Immobiliare
+**03 / Art direction · original multipage front-end prototype**
 
-A premium real estate website concept by **Samuele Giovanni Lana**, focused on presenting properties as considered editorial experiences rather than generic catalogue entries. The six-page front-end prototype connects high-end presentation, practical property exploration and service-oriented interfaces.
+An editorial real estate website concept by **Samuele Giovanni Lana**, focused on presenting properties as considered visual experiences rather than generic catalogue entries. This repository now hosts the original project front-end as a portfolio demonstration, with narrowly scoped privacy and safety adjustments, rather than a synthetic redesign.
 
-> **Portfolio disclosure:** The images below are **anonymized illustrative reconstructions, not original screenshots**. Every property illustration is newly drawn, every listing and interface label is synthetic, and the placeholder brand does not identify a real business. They communicate the design principles observed in the original prototype without publishing its assets or source.
+> **Portfolio disclosure:** This is an independent, non-official design prototype. The original source presentation, design, typography, layout, navigation and existing public-facing image references are retained. The displayed listings, profiles, tracker values and service claims are demonstration content; the site does not provide real estate services.
 
-![Anonymized editorial discovery concept](assets/editorial-discovery.svg)
+## Explore the project
 
-*Figure 1 — A reconstruction of the visual-first, image-led discovery experience. Original vector artwork and fictional listings.*
+Run or serve the project as a static website, beginning with `index.html`. The navigation connects the original six HTML documents.
 
-## The design problem
-
-Real estate interfaces have two competing jobs: communicate the atmosphere of a property and help visitors quickly narrow a collection. In a premium brand context, an overly dense catalogue can flatten the sense of place; an overly editorial landing page can hide the practical routes towards details and enquiries.
-
-This prototype explores a balance between both. Its visual language is supported by shared dark text, restrained red accents, generous light spaces, serif display typography and more utilitarian sans-serif text. Property imagery has prominent placement, while listing-specific controls sit in clearly defined areas.
-
-## Design decisions
-
-| Challenge | Approach observed in the prototype | Why it matters |
+| Original page | Purpose | Interface features |
 |---|---|---|
-| Establish a premium voice | Large serif display titles, image-led sections and restrained accent colour | Keeps the property and its atmosphere at the centre of the composition |
-| Preserve browsing clarity | A dedicated property index with checkbox controls, range input, select and cards | Separates editorial storytelling from the practical task of narrowing a collection |
-| Make property details scannable | Gallery-led detail layout, supporting content and distinct call-to-action areas | Helps visitors move from visual interest to relevant details without overwhelming the page |
-| Separate service from discovery | Dedicated valuation form and separate tracker interface with chart and summary elements | Allows functional tasks to take priority when the visitor is no longer simply browsing |
-| Support different screen widths | Responsive grid and spacing utility classes across the six pages | Shows consideration of adapting layout from narrow screens to wide screens; device testing remains necessary |
+| [index.html](index.html) | Landing | Hero and editorial introduction, selected properties, tracker preview, principal navigation |
+| [immobili.html](immobili.html) | Collection | Listing cards, checkbox controls, range slider and zone selector |
+| [dettaglio.html](dettaglio.html) | Property detail | Image gallery, compact specifications, description, agent card and action buttons |
+| [chi-siamo.html](chi-siamo.html) | Brand introduction | Editorial typography and responsive team-profile composition |
+| [valutazione.html](valutazione.html) | Valuation request | Dedicated form structure; submission prevented locally |
+| [tracker.html](tracker.html) | Tracking concept | Separate dashboard layout, static summary metrics and Chart.js visualisation |
 
-![Anonymized property detail, valuation and tracking concept](assets/property-service-journey.svg)
+## Design challenge and rationale
 
-*Figure 2 — An original reconstruction of the property-to-service journey. The form labels, artwork, chart and indicators are fictional; no real records or measurements appear.*
+Premium property interfaces need to communicate the atmosphere of a space without sacrificing the basic task of finding relevant listings. This project explores that balance through large serif headings, image-led compositions, a strong but restrained red accent, generous backgrounds and utilitarian text styles.
+
+| Challenge | Approach observed in the original implementation |
+|---|---|
+| Brand presentation | Hero imagery and confident display typography establish the editorial identity |
+| Property discovery | Dedicated index separates catalogue browsing from the landing-page narrative |
+| Detail hierarchy | Gallery, specifications and action area present property details in a scannable sequence |
+| Service workflow | A dedicated valuation page groups the inputs and service explanation |
+| Tracking concept | A separate dashboard presents summary indicators and a chart concept |
+| Responsive layout | Utility breakpoints and grid classes explore adaptation to different screen widths |
 
 ## Information architecture
 
-The project contains six HTML pages. The original source includes navigation from the landing page to its primary destinations, and the listing index links to the detail page. The diagram expresses the intended experience structure, not an assertion that every possible interaction is wired or deployed.
-
 ```mermaid
 flowchart LR
-  A[Landing page] --> B[Property index]
+  A[Landing page] --> B[Property collection]
   B --> C[Property detail]
   A --> D[Brand introduction]
-  A --> E[Valuation request concept]
-  A --> F[Tracking interface concept]
+  A --> E[Valuation]
+  A --> F[Tracker concept]
 ```
 
-| Page | Purpose | Verified interface elements |
-|---|---|---|
-| Landing | First impression and access to key routes | Image-led content, responsive card layouts, navigation links |
-| Collection | Explore a property catalogue | Listing cards, checkbox controls, range slider and select |
-| Property detail | Present a selected property | Image gallery, responsive content grid, buttons |
-| Brand introduction | Present the business identity | Typography, image composition and a responsive multi-column layout |
-| Valuation | Explore a short service request | Dedicated form structure with four inputs and a button |
-| Tracker | Explore the service dashboard concept | Separate layout, summary blocks, sidebar and a Chart.js canvas |
+## Technology and implementation
 
-## Front-end implementation
+- **HTML**: original multipage front-end with shared visual language.
+- **Tailwind CSS**: utility-based layout, responsive breakpoints, typography and visual styling.
+- **Google Fonts**: original font references for Inter and Playfair Display.
+- **Font Awesome**: original icon library.
+- **Chart.js**: original chart implementation in the tracking view.
+- **Unsplash**: original public image URL references; the photos are not downloaded or re-hosted in the repository.
 
-- **HTML**: multipage architecture with shared visual conventions and links between the primary destinations.
-- **Tailwind CSS**: utility-based layout, responsive breakpoints, typography, spacing and reusable-looking UI treatments.
-- **JavaScript**: inline scripts include front-end configuration and a chart concept in the tracking view.
-- **Visual system**: repeated serif/sans hierarchy, restrained accent colour, rounded controls/cards and image treatments with object-cover and overflow handling.
-- **Charts**: Chart.js is included in the tracker prototype; no live data integration is claimed.
+This is a static front-end prototype. The original collection controls and action buttons do not by themselves establish live filtering, contact or valuation functionality. The tracker is not a real authenticated area and its contents are illustrative. No backend, account credentials, private records, API keys or production deployment are supplied.
 
-### Technical boundaries and production considerations
+## Privacy and safety adjustments
 
-This is a front-end design prototype. A visual filter interface does not by itself prove a working filtering engine, and a form does not establish a working valuation service. Static source inspection did not establish a connected API, persistent state, authenticated tracking, validation coverage, accessibility conformance or live deployment. These would be necessary follow-up tasks for a production version: connect a validated property data source, implement explicit filtering state, verify responsive breakpoints and keyboard accessibility, and connect securely handled form/consent flows with a properly authenticated service.
+The publicly served six pages are derived directly from the selected local project; no visual redesign or new content architecture has been substituted.
 
-## Privacy and usage
-
-Only this explanatory write-up and two newly created, self-contained vector illustrations are included. No original implementation files, brand assets, listing images, personal records, confidential details, endpoints, credentials or actual project metrics are distributed. The reconstructed illustrations are not pixel-identical and are not an interactive version of the original project.
+- A small portfolio-only / non-official disclosure and non-indexing metadata were added.
+- The incomplete original team sample profiles were anonymized where names could not be verified as public staff. The agency's public identity, public business address and publicly listed representative name remain, with stock profiles explicitly marked illustrative.
+- A potentially identifying residential address and recipient name in the tracker preview were removed; sample feedback was anonymized. The remaining static metrics are demonstration values.
+- The valuation form does not transmit or store information. Submission is intercepted locally, and users are told not to enter personal data.
+- Original public-facing image and library URLs are preserved exactly. This repository does not fetch or duplicate the original remote photos.
 
 ### Selected work
 - [Photography portfolio](https://github.com/usersamuel123/photography-portfolio-case-study)
