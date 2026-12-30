@@ -1,4 +1,6 @@
 # Luxury property design — Paradisi Immobiliare
+
+**[Open the original frontend preview ↗](https://usersamuel123.github.io/luxury-property-design-case-study/)**
 **03 / Art direction · original multipage front-end prototype**
 
 An editorial real estate website concept by **Samuele Giovanni Lana**, focused on presenting properties as considered visual experiences rather than generic catalogue entries. This repository now hosts the original project front-end as a portfolio demonstration, with narrowly scoped privacy and safety adjustments, rather than a synthetic redesign.
