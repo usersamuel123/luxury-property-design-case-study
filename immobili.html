@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta name="robots" content="noindex,nofollow">
+    <meta charset="UTF-8">
+    <title>Immobili in Vendita | Paradisi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = { theme: { extend: { colors: { 'brand-red': '#C41E3A', 'brand-dark': '#0F172A', 'brand-gray': '#F8FAFC' }, fontFamily: { 'sans': ['Inter', 'sans-serif'], 'serif': ['Playfair Display', 'serif'] } } } }
+    </script>
+</head>
+<body class="bg-brand-gray text-brand-dark font-sans">
+    <div role="note" style="background:#0F172A;color:#fff;padding:6px 12px;text-align:center;font:12px/1.4 Arial,sans-serif;letter-spacing:.02em">PROTOTIPO PORTFOLIO · Non è il sito ufficiale. Contenuti, profili e dati dimostrativi; nessun servizio attivo.</div>
+    <nav class="sticky top-0 z-50 bg-white border-b border-gray-100 py-4 px-6 md:px-12 flex justify-between items-center shadow-sm">
+        <a href="index.html" class="flex items-center gap-3"><div class="w-10 h-10 bg-brand-red flex items-center justify-center text-white font-serif font-bold text-xl rounded">P</div><span class="font-serif font-bold text-xl">PARADISI.</span></a>
+        <div class="hidden lg:flex gap-8 font-sans text-sm font-medium text-gray-600">
+            <a href="immobili.html" class="text-brand-red font-bold">Comprare</a>
+            <a href="valutazione.html" class="hover:text-brand-red transition">Vendere</a>
+            <a href="tracker.html" class="hover:text-brand-red transition">Tracker</a>
+        </div>
+    </nav>
+
+    <div class="max-w-7xl mx-auto px-6 py-12 grid grid-cols-1 lg:grid-cols-4 gap-12">
+        <!-- Sidebar Filters -->
+        <div class="hidden lg:block">
+            <h3 class="font-bold mb-6">Filtra Ricerca</h3>
+            <div class="space-y-6">
+                <div><label class="text-xs font-bold text-gray-400 uppercase">Zona</label><select class="w-full mt-2 p-2 border rounded bg-white"><option>Tutte le zone</option><option>Centro</option><option>San Giusto</option><option>Barcola</option></select></div>
+                <div><label class="text-xs font-bold text-gray-400 uppercase">Tipologia</label><div class="mt-2 space-y-2 text-sm"><label class="flex items-center gap-2"><input type="checkbox"> Appartamento</label><label class="flex items-center gap-2"><input type="checkbox"> Villa</label><label class="flex items-center gap-2"><input type="checkbox"> Attico</label></div></div>
+                <div><label class="text-xs font-bold text-gray-400 uppercase">Prezzo Max</label><input type="range" class="w-full mt-2 accent-brand-red"></div>
+            </div>
+        </div>
+
+        <!-- Grid -->
+        <div class="lg:col-span-3">
+            <h1 class="font-serif text-3xl mb-8">Immobili a Trieste <span class="text-gray-400 text-lg font-sans font-normal">(12 Risultati)</span></h1>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Card 1 -->
+                <a href="dettaglio.html" class="bg-white rounded overflow-hidden shadow-sm hover:shadow-xl transition duration-300 group">
+                    <div class="h-64 relative overflow-hidden"><img src="https://images.unsplash.com/photo-1600210492493-0946911123ea?q=80&w=1974&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-105 transition duration-500"></div>
+                    <div class="p-6">
+                        <div class="text-xs text-gray-500 uppercase mb-2">Largo Barriera</div>
+                        <h3 class="font-serif text-xl font-medium mb-2">Signorile Ristrutturato</h3>
+                        <div class="font-bold text-brand-red text-lg">€ 320.000</div>
+                    </div>
+                </a>
+                <!-- Card 2 -->
+                <a href="dettaglio.html" class="bg-white rounded overflow-hidden shadow-sm hover:shadow-xl transition duration-300 group">
+                    <div class="h-64 relative overflow-hidden"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?q=80&w=1974&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-105 transition duration-500"></div>
+                    <div class="p-6">
+                        <div class="text-xs text-gray-500 uppercase mb-2">San Giusto</div>
+                        <h3 class="font-serif text-xl font-medium mb-2">Attico Vista Mare</h3>
+                        <div class="font-bold text-brand-red text-lg">€ 450.000</div>
+                    </div>
+                </a>
+                <!-- Card 3 -->
+                <a href="dettaglio.html" class="bg-white rounded overflow-hidden shadow-sm hover:shadow-xl transition duration-300 group">
+                    <div class="h-64 relative overflow-hidden"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=2053&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-105 transition duration-500"></div>
+                    <div class="p-6">
+                        <div class="text-xs text-gray-500 uppercase mb-2">Opicina</div>
+                        <h3 class="font-serif text-xl font-medium mb-2">Villa con Parco</h3>
+                        <div class="font-bold text-brand-red text-lg">€ 850.000</div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
