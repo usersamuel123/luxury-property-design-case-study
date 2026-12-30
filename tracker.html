@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta name="robots" content="noindex,nofollow">
+    <meta charset="UTF-8">
+    <title>My Home Tracker | Area Riservata</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: { colors: { 'brand-red': '#C41E3A', 'brand-dark': '#0F172A', 'brand-gray': '#F8FAFC' }, fontFamily: { 'sans': ['Inter', 'sans-serif'], 'serif': ['Playfair Display', 'serif'] } }
+            }
+        }
+    </script>
+</head>
+<body class="bg-brand-gray font-sans text-brand-dark">
+    <div role="note" style="background:#0F172A;color:#fff;padding:6px 12px;text-align:center;font:12px/1.4 Arial,sans-serif;letter-spacing:.02em">PROTOTIPO PORTFOLIO · Non è il sito ufficiale. Contenuti, profili e dati dimostrativi; nessun servizio attivo.</div>
+
+    <!-- Sidebar / Nav Mobile -->
+    <div class="flex h-screen overflow-hidden">
+        <!-- Sidebar -->
+        <aside class="w-64 bg-white border-r border-gray-200 hidden md:flex flex-col">
+            <div class="p-6 border-b border-gray-100 flex items-center gap-2">
+                <div class="w-8 h-8 bg-brand-red flex items-center justify-center text-white font-serif font-bold rounded">P</div>
+                <span class="font-bold tracking-tight">TRACKER</span>
+            </div>
+            <nav class="flex-1 p-4 space-y-2">
+                <a href="#" class="flex items-center gap-3 px-4 py-3 bg-brand-red/5 text-brand-red rounded-lg font-medium"><i class="fas fa-home"></i> La mia Casa</a>
+                <a href="#" class="flex items-center gap-3 px-4 py-3 text-gray-500 hover:bg-gray-50 rounded-lg"><i class="fas fa-file-contract"></i> Documenti</a>
+                <a href="#" class="flex items-center gap-3 px-4 py-3 text-gray-500 hover:bg-gray-50 rounded-lg"><i class="fas fa-calendar-alt"></i> Appuntamenti</a>
+                <a href="index.html" class="flex items-center gap-3 px-4 py-3 text-gray-500 hover:bg-gray-50 rounded-lg mt-auto"><i class="fas fa-sign-out-alt"></i> Esci</a>
+            </nav>
+            <div class="p-4 border-t border-gray-100">
+                <div class="flex items-center gap-3">
+                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=100" class="w-10 h-10 rounded-full object-cover">
+                    <div class="text-xs">
+                        <div class="font-bold">Manuel Paradisi</div>
+                        <div class="text-gray-400">Il tuo agente</div>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="flex-1 overflow-y-auto p-6 md:p-10">
+            <header class="flex justify-between items-center mb-8">
+                <div>
+                    <h1 class="font-serif text-3xl font-bold mb-1">Bentornato.</h1>
+                    <p class="text-gray-500 text-sm">Ecco cosa sta succedendo con la tua vendita in <strong>un immobile dimostrativo</strong>.</p>
+                </div>
+                <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wide flex items-center gap-2">
+                    <span class="w-2 h-2 bg-green-500 rounded-full animate-pulse"></span> Online
+                </span>
+            </header>
+
+            <!-- KPI Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6 mb-8">
+                <div class="bg-white p-6 rounded-xl border border-gray-100 shadow-sm">
+                    <div class="text-gray-400 text-xs uppercase font-bold mb-2">Prezzo Richiesto</div>
+                    <div class="text-2xl font-bold font-serif">€ 245.000</div>
+                </div>
+                <div class="bg-white p-6 rounded-xl border border-gray-100 shadow-sm">
+                    <div class="text-gray-400 text-xs uppercase font-bold mb-2">Visualizzazioni Totali</div>
+                    <div class="text-2xl font-bold">1,248</div>
+                    <div class="text-xs text-green-500 mt-1"><i class="fas fa-arrow-up"></i> +12% questa settimana</div>
+                </div>
+                 <div class="bg-white p-6 rounded-xl border border-gray-100 shadow-sm">
+                    <div class="text-gray-400 text-xs uppercase font-bold mb-2">Visite di Persona</div>
+                    <div class="text-2xl font-bold">8</div>
+                    <div class="text-xs text-gray-400 mt-1">Ultima: Ieri ore 18:00</div>
+                </div>
+                 <div class="bg-brand-red text-white p-6 rounded-xl shadow-lg shadow-red-500/20">
+                    <div class="text-white/80 text-xs uppercase font-bold mb-2">Offerte Ricevute</div>
+                    <div class="text-3xl font-bold">1</div>
+                    <button class="mt-4 bg-white text-brand-red px-4 py-2 rounded text-xs font-bold uppercase w-full hover:bg-gray-100">Vedi Dettagli</button>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Chart Section -->
+                <div class="lg:col-span-2 bg-white p-6 rounded-xl border border-gray-100 shadow-sm">
+                    <h3 class="font-bold text-lg mb-6">Andamento Interesse</h3>
+                    <canvas id="viewsChart" height="150"></canvas>
+                </div>
+
+                <!-- Feedback Feed -->
+                <div class="bg-white p-6 rounded-xl border border-gray-100 shadow-sm">
+                    <h3 class="font-bold text-lg mb-6">Feedback Visitatori</h3>
+                    <div class="space-y-4">
+                        <div class="p-4 bg-gray-50 rounded-lg border border-gray-100">
+                            <div class="flex justify-between text-xs mb-2">
+                                <span class="font-bold">Visita #8</span>
+                                <span class="text-gray-400">02 Gen</span>
+                            </div>
+                            <div class="flex gap-2 items-start">
+                                <i class="fas fa-smile text-green-500 mt-1"></i>
+                                <p class="text-sm text-gray-600">"Feedback di esempio sulla luminosità degli ambienti."</p>
+                            </div>
+                        </div>
+                        <div class="p-4 bg-gray-50 rounded-lg border border-gray-100">
+                            <div class="flex justify-between text-xs mb-2">
+                                <span class="font-bold">Visita #7</span>
+                                <span class="text-gray-400">28 Dic</span>
+                            </div>
+                            <div class="flex gap-2 items-start">
+                                <i class="fas fa-meh text-yellow-500 mt-1"></i>
+                                <p class="text-sm text-gray-600">"Feedback dimostrativo su posizione e finiture."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        const ctx = document.getElementById('viewsChart').getContext('2d');
+        new Chart(ctx, {
+            type: 'line',
+            data: {
+                labels: ['Lun', 'Mar', 'Mer', 'Gio', 'Ven', 'Sab', 'Dom'],
+                datasets: [{
+                    label: 'Visualizzazioni Web',
+                    data: [12, 19, 15, 25, 22, 30, 45],
+                    borderColor: '#C41E3A',
+                    backgroundColor: 'rgba(196, 30, 58, 0.1)',
+                    tension: 0.4,
+                    fill: true
+                }]
+            },
+            options: { responsive: true, plugins: { legend: { display: false } }, scales: { y: { beginAtZero: true, grid: { display: false } }, x: { grid: { display: false } } } }
+        });
+    </script>
+</body>
+</html>
